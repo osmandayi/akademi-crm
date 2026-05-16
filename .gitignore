@@ -31,3 +31,6 @@ coverage
 *.tsbuildinfo
 vite.config.d.ts
 vitest.config.d.ts
+
+# Claude Code local settings
+.claude/settings.local.json
